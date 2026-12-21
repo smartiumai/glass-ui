@@ -1,0 +1,9 @@
+{
+  "install": "pnpm install --frozen-lockfile",
+  "terminals": [
+    {
+      "name": "Dev Server",
+      "command": "PORT=5173 pnpm dev"
+    }
+  ]
+}
